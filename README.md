@@ -5,7 +5,9 @@
 **A cloud or a jumbo jet: which is heavier?**<br>
 A daily guessing game with a giant scale, in a harbour made of characters.
 
-![Two cranes hold a cloud and a plane over a giant scale, and a cat lies on top](docs/start.jpg)
+### [▶ Play in your browser](https://s0uru.github.io/heavyish/)
+
+[![Two cranes hold a cloud and a plane over a giant scale, and a cat lies on top](docs/start.jpg)](https://s0uru.github.io/heavyish/)
 
 </div>
 
