@@ -9,19 +9,19 @@ const DAY = 864e5
 const FIRST_DAY = Date.UTC(2026, 11, 29) / DAY
 
 /**
- * How many times heavier one thing of each pair is, at least and at most. The day starts with a
- * thing that flies into space, and then the pairs get closer and closer.
+ * How many times heavier one thing of each pair is, at least and at most. Every pair is close
+ * enough to think about it, and they get closer and closer.
  */
-const STEPS = [[1e4, 1e6], [40, 400], [15, 60], [8, 20], [6, 12], [4.5, 8], [3.5, 6], [3, 4.5], [2.5, 3.8], [1.8, 3.2]]
+const STEPS = [[2.5, 3], [2.5, 3], [2.4, 3], [2.3, 2.8], [2.2, 2.7], [2.1, 2.5], [2, 2.4], [2, 2.3], [1.5, 2.1], [1.3, 2.1]]
 export const ROUNDS = STEPS.length
 /** So many pairs of a day should have a pile or something too big to know its weight by heart. */
-const HARD_PAIRS = 7
+const HARD_PAIRS = 3
 /** For so many days a thing does not come back, or a shorter time if there are not enough others. */
 const REST = 10
 const SHORT_REST = 4
 /** So many days are made together. */
 const CYCLE = 60
-const GROUPS = 4
+const GROUPS = 3
 
 /** The number of today's game. It changes at midnight on the clock of the player. */
 export function today(): number {

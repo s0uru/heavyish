@@ -1,4 +1,4 @@
-import { ROUNDS } from './daily'
+import { pairsOn, ROUNDS } from './daily'
 
 export type Stats = { played: number; best: number; streak: number; lastDay: number }
 
@@ -7,13 +7,16 @@ const STATS = 'heavyish:record'
 
 export const isDone = (hits: boolean[]) => hits.length === ROUNDS
 
+const pairIds = (day: number) => pairsOn(day).map(([a, b]) => `${a.id} ${b.id}`).join()
+
+/** The hits belong to their pairs. When an update of the page changes the pairs, the day starts again. */
 export function loadHits(day: number): boolean[] {
-  const saved = load<{ day: number; hits: boolean[] }>(GAME)
-  return saved?.day === day ? saved.hits : []
+  const saved = load<{ day: number; hits: boolean[]; pairs?: string }>(GAME)
+  return saved?.day === day && saved.pairs === pairIds(day) ? saved.hits : []
 }
 
 export function saveHits(day: number, hits: boolean[]) {
-  save(GAME, { day, hits })
+  save(GAME, { day, hits, pairs: pairIds(day) })
 }
 
 /** The streak is over when a whole day was skipped. */

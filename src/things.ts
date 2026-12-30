@@ -329,7 +329,7 @@ const LIST = `
 
 /** These differ too much from one to another, or the weight is an estimate. */
 const ROUGH = /^All |sheep|goat|cactus|camel|bison|buffalo|dolphin|pig|tortoise|octopus|wolf|koala|sloth/
-const marginOf = (name: string, article?: string) => (!article ? 3 : ROUGH.test(name) ? 2.5 : 1.8)
+const marginOf = (name: string, article?: string) => (!article || ROUGH.test(name) ? 2 : 1.3)
 
 export const THINGS: Thing[] = LIST.trim().split('\n').map((line) => {
   const [id, name, weight, drawings, article] = line.split('|').map((part) => part.trim())

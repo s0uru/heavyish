@@ -20,7 +20,7 @@ Two things hang above the scale. Pick the heavier one, then watch them fall.
 | ![A toilet and a million dollar bills hang above the scale](docs/guess.jpg) | ![The dollar bills are 29 times heavier](docs/answer.jpg) |
 
 - There are 10 new pairs every day, the same for everyone
-- The weights get closer from pair to pair, so the day starts easy and ends hard
+- One thing is never more than 3 times heavier, and the weights get closer from pair to pair
 - The arrow keys work too
 - Your result can be shared as colored signs, without giving away the answers
 - Playing every day builds a streak
@@ -28,13 +28,12 @@ Two things hang above the scale. Pick the heavier one, then watch them fall.
 ## Look around the harbour
 
 - The bigger the difference, the higher the light thing flies
-- When one thing is over 15 times heavier, the other one never comes down again
 - The cat on the crane sleeps, yawns and washes its paw, until something falls on the scale
 - It is the same cat as in [Guesscii](https://github.com/s0uru/guesscii) and [Hundredish](https://github.com/s0uru/hundredish)
 
 ## Where the weights come from
 
-There are 310 things, from a mosquito up. Many weights come from Wikipedia, and the results link to the page. Things with only a rough weight are paired with something clearly lighter or heavier, so that nobody can argue about the answer.
+There are 310 things, from a mosquito up. Many weights come from Wikipedia, and the results link to the page. Things with only a rough weight are paired with something at least 2 times lighter or heavier, so that nobody can argue about the answer.
 
 ## Run it yourself
 
